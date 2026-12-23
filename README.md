@@ -138,13 +138,6 @@ The demo is a single static file with its data embedded.
 2. All interactions are served from the embedded snapshot, so no network or credentials are needed.
 
 ---
-
-## Screenshots
-
-![Sale Orders](sale_orders.png)
-![Projection](projection.png)
-![Seller View](seller_view.png)
-![Stock](stock.png)
 ![GRN](grn.png)
 
 ---
