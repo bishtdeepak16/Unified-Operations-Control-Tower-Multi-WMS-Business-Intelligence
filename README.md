@@ -138,10 +138,3 @@ The demo is a single static file with its data embedded.
 2. All interactions are served from the embedded snapshot, so no network or credentials are needed.
 
 ---
-![GRN](grn.png)
-
----
-
-## Author
-
-**Vipin**, Operations Data Analyst. Designed and built the KPI framework, data model, pipelines and dashboard.
